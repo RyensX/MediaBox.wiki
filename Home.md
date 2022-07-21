@@ -6,6 +6,11 @@
 ## 插件开发要求
 插件需要使用**Kotlin**编写，主要是每个页面数据组件获取数据的方法是```suspend```的，如果需要的话也可以使用Java编写，只是在返回数据的地方要用```suspendCoroutine```等**包裹**。
 
+## 相关资源
+* [媒体盒子APP](https://github.com/RyensX/MediaBox)
+* [插件API](https://github.com/RyensX/MediaBoxPlugin)
+* [官方插件仓库](https://github.com/RyensX/MediaBoxPluginRepository)
+
 数据解析方面只需要会简单爬虫即可，开发时可以使用[WebUtil](https://github.com/RyensX/MediaBoxPlugin/blob/dev/pluginApi/src/main/java/com/su/mediabox/pluginapi/util/WebUtil.kt)辅助，轻松获取数据。
 
 ## 使用案例
